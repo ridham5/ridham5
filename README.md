@@ -1,9 +1,9 @@
 ## Hi, I'm Ridham 👋
 
 Computer Engineering (Software Option) student at **Toronto Metropolitan University**, graduating **April 2027**.
-I build backend systems in Python and SQL, and I'm looking for **new-grad Software Engineer roles (2027)**.
+I build backend and distributed systems, and I like working close to the hardware too. Looking for **new-grad Software Engineer roles (2027)**.
 
-- 💼 16 months at the **IESO** (Ontario's electricity system operator), automating market-assessment workflows with Python and Oracle SQL. Cut one assessment's prep time from about a week to under 30 minutes
+- 💼 **Market Power Mitigation Intern (16-month PEY) at the IESO**, Ontario's electricity system operator: automated 15+ market-assessment workflows in Python and Oracle SQL, cutting one assessment's prep from about a week to under 30 minutes, and led 4 co-op students rebuilding a market-monitoring application
 - 🔐 Building the backend for **SecureSense**, an IoT tamper-detection capstone
 - 📍 Toronto / Brampton, ON
 
@@ -11,14 +11,19 @@ I build backend systems in Python and SQL, and I'm looking for **new-grad Softwa
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**SecureSense**](https://github.com/ridham5/SecureSense) | Backend for an ESP32 tamper-detection device: validates HMAC-signed messages, blocks replays, recovers from outages with 0 lost or duplicate events | Python, FastAPI, SQLite, pytest, Docker, GitHub Actions |
-| [**Rideshare Management System**](https://github.com/ridham5/Rideshare-Carpool-Management-System) | Full-stack carpool app: post, search and book rides, with role-based access and no overbooking. I was PM and backend developer | React, Node.js, Express, MongoDB, JWT |
-| [**Movie Recommendation System**](https://github.com/ridham5/Movie-Recommendation-System) | Content-based recommender using genre vectors and cosine similarity | Python, pandas, scikit-learn |
-| [**Clothing Retail Store DBMS**](https://github.com/ridham5/Clothing-Retail-Store-DBMS) | Normalized Oracle database with reporting views and an APEX front end | Oracle SQL, APEX |
+| [**SecureSense**](https://github.com/ridham5/SecureSense) | Backend for an ESP32 tamper-detection safe: validates HMAC-signed device messages, blocks replays, and recovers from outages with 0 lost or duplicate events. 0.91 ms median processing | Python, FastAPI, SQLite, pytest, Docker, GitHub Actions |
+| [**AI Image Detector**](https://github.com/ridham5/ai-image-detector) | Tells real photos from AI-generated ones with three methods (FFT + SVM, ResNet-50, CLIP). ResNet-50 reaches 96.6% accuracy (AUC 0.995); robustness and unseen-generator tests, Grad-CAM, live demo | Python, PyTorch, scikit-learn, CLIP, Gradio |
+| [**Student Budget Microservices**](https://github.com/ridham5/student-budget-microservices) | Budgeting app split into 5 microservices with a database each, async messaging over Kafka, deployed with Docker on Kubernetes (Google Cloud) | Java, JAX-RS, Tomcat, MySQL, Kafka, Docker, Kubernetes, GKE |
+| [**Rideshare Management System**](https://github.com/ridham5/Rideshare-Carpool-Management-System) | Full-stack carpool app: post, search and book rides, with role-based access and atomic seat booking so no ride is overbooked. I was PM and backend developer | React, Node.js, Express, MongoDB, JWT |
+| [**MCB1700 Media Center**](https://github.com/ridham5/MCB1700-Media-Center) | Firmware for an ARM Cortex-M3 board: photo gallery, USB audio player, Tetris and Snake on a 320×240 LCD with 64 KB of RAM | C, ARM Cortex-M3, Keil µVision |
+| [**GridWatch**](https://github.com/ridham5/GridWatch) | UofTHacks 13: real-time Ontario electricity demand dashboard from IESO data, with peak-hour forecasting | Python, FastAPI |
 
 ### Tools I use most
 
-`Python` · `SQL / Oracle` · `FastAPI` · `pandas` · `JavaScript` · `React` · `Node.js / Express` · `MongoDB` · `Docker` · `Git` · `pytest`
+**Languages:** `Python` · `Java` · `C` · `SQL (Oracle, MySQL)` · `JavaScript`
+**Backend & data:** `FastAPI` · `Node.js / Express` · `JAX-RS` · `pandas` · `PyTorch`
+**Infra:** `Docker` · `Kubernetes` · `Kafka` · `GitHub Actions` · `Linux` · `Git`
+**Embedded:** `ARM Cortex-M3` · `ESP32`
 
 ### Contact
 
